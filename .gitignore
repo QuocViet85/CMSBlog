@@ -1,0 +1,11 @@
+CMSBlog.Api/bin
+CMSBlog.Api/obj
+
+CMSBlog.Core/bin
+CMSBlog.Core/obj
+
+CMSBlog.Data/bin
+CMSBlog.Data/obj
+
+CMSBlog.WebApp/bin
+CMSBlog.WebApp/obj

@@ -1,0 +1,6 @@
+@CMSBlog.Data_HostAddress = http://localhost:5213
+
+GET {{CMSBlog.Data_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
